@@ -4,4 +4,8 @@ my.pok <- read.table("pokRdex-comma.csv",
                      header = TRUE,
                      )
 
-print(my.pok)
+# print(my.pok)
+
+my.pok2 <- read.csv("pokRdex-comma.csv",)
+
+print(my.pok2)
